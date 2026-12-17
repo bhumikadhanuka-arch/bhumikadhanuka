@@ -107,6 +107,7 @@ window.FOLIO = {
     { id: 'resume',              project: 'resume',              zone: 'resume',     order: 1, col: 1,  row: 1,  label: 'ABOUT ME' },
     { id: 'embroidery-catan',    project: 'embroidery-catan',    zone: 'embroidery', order: 2, col: 3,  row: 11, label: 'THREADS OF CATAN' },
     { id: 'embroidery-chikankari', project: 'embroidery-chikankari', zone: 'embroidery', order: 2, col: 3, row: 5, label: 'NAZAQAT' },
+    { id: 'embroidery-sashiko',    project: 'embroidery-sashiko',    zone: 'embroidery', order: 2, col: 7,  row: 7,  label: 'THE SASHIKO EDIT' },
     { id: 'print-elephant',      project: 'print-elephant',      zone: 'print',      order: 3, col: 13, row: 5,  label: 'RETRO - 1950S FIRST LADY PINK' },
     { id: 'weaving-beaches',     project: 'weaving-beaches',     zone: 'weaving',    order: 4, col: 13, row: 19, label: 'AT THE BEACH HOUSE' },
   ],
