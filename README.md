@@ -90,3 +90,4 @@ Targets are real buttons: Tab to one (its label shows), press Enter or Space. Ea
 - Screens: Home, **How to play** (legend, shown before the game), Game, project decks.
 - Slides are the exported Canva pages (content area only, chrome cropped) stored in `projects/<id>/NN.jpg` and rendered with the `shot` layout. To update a slide, re-export it from Canva and overwrite the matching JPG. Slide thumbnails and the slide menu come from the slide list in `src/projects.js`.
 - Project ids keep their original names (`embroidery-chikankari` is Nazaqat, `print-elephant` is RETRO, `weaving-beaches` is At the Beach House).
+ 
